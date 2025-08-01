@@ -1,0 +1,79 @@
+/* Estilos generales para el cuerpo de la página */
+body {
+    font-family: Arial, sans-serif; /* Cambia el tipo de fuente */
+    background-color: #f0f0f0;    /* Color de fondo */
+    color: #333;                  /* Color del texto */
+    margin: 0;                    /* Elimina el margen por defecto del navegador */
+    line-height: 1.6;             /* Espaciado entre líneas del texto */
+}
+
+/* Estilos para el encabezado (header) */
+header {
+    background-color: #007bff;    /* Color de fondo azul */
+    color: white;                 /* Color del texto blanco */
+    padding: 1rem;                /* Relleno interno */
+    text-align: center;           /* Alineación del texto al centro */
+}
+
+header h1 {
+    margin: 0;                    /* Elimina el margen del título */
+}
+
+/* Estilos para la sección principal (main) */
+main {
+    padding: 2rem;
+}
+
+/* Estilos para las tarjetas (clase .tarjeta) */
+.tarjeta {
+    background-color: white;
+    border-radius: 8px;           /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Estilos para el contenedor de botones (clase .contenedor) */
+.contenedor {
+    display: flex;                /* Usa Flexbox para alinear los elementos en una fila */
+    gap: 1rem;                    /* Espacio entre los elementos */
+}
+
+/* Estilos para el botón primario (clase .boton-primario) */
+.boton-primario {
+    background-color: #007bff;
+    color: white;
+    border: none;                 /* Sin borde */
+    padding: 0.75rem 1.5rem;      /* Relleno interno */
+    border-radius: 5px;
+    cursor: pointer;              /* Cambia el cursor al pasar por encima */
+    transition: background-color 0.3s ease; /* Transición suave al cambiar el color */
+}
+
+/* Estilos para el botón cuando el ratón está encima (hover) */
+.boton-primario:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos para el botón secundario (clase .boton-secundario) */
+.boton-secundario {
+    background-color: #6c757d;    /* Color gris */
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boton-secundario:hover {
+    background-color: #5a6268;
+}
+
+/* Estilos para el pie de página (footer) */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #343a40;
+    color: white;
+}
